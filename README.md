@@ -20,14 +20,14 @@ This should take no more than **1 hour**.
     *   Paste your **GitHub Repository Link** and **Live Website Link** in the Rebase LMS dashboard.
 
 ### What I Added
-*   `Installed cors and nodemon`
-*   `Added the frontend url as origin to cors origin and the methods called to tighten security`
-*   `created a mongodb database and added it to the dotenv file i created`
-*   `added gitignore to the backend and added my node_modules and dotenv file`
-*   `Installed/created vite`
-*   `Added my backend url to my frontend so it can be called from fetch`
-*   `Changed the Incorrect parameter name in the frontend`
-*   `Made the todo task to display on the todo list once added even without refresh`
+*   Installed cors and nodemon
+*   Added the frontend url as origin to cors origin and the methods called to tighten security
+*   created a mongodb database and added it to the dotenv file i created
+*   added gitignore to the backend and added my node_modules and dotenv file
+*   Installed/created vite`
+*   Added my backend url to my frontend so it can be called from fetch
+*   Changed the Incorrect parameter name in the frontend
+*   Made the todo task to display on the todo list once added even without refresh
 
 ### Setup
 *   `cd backend && npm install && npm run dev`
